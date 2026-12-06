@@ -1,13 +1,19 @@
 # Lucas Bedatty
 
-Cloud-focused professional passionate about building reliable, scalable infrastructure. I work across the full platform engineering stack — from designing cloud architectures on AWS, GCP, and Azure to automating deployments with Terraform, CDK, and GitOps workflows. I enjoy tackling complex distributed systems challenges, tightening observability pipelines, and making developer experience smoother through solid CI/CD practices. Always learning, always shipping.
+Cloud and platform engineering professional focused on building reliable, scalable infrastructure. I work across cloud architectures, Kubernetes, infrastructure as code, automation, and CI/CD, with an interest in distributed systems, observability, and developer experience.
 
 ## About Me
 
 - 💼 Currently working at [LerianStudio](https://lerian.studio)
 - ☁️ Focused on cloud architecture and platform engineering
-- 🎓 Computer Technician graduate at [IFSUL](http://www.ifsul.edu.br/)
-- 🎓 B.Sc. in Systems Analysis and Development at [UNOPAR](https://www.unopar.com.br/)
+
+## Education
+
+- 🎓 **Postgraduate degree in Software Architecture, Data Science, and Cybersecurity** — [Pontifical Catholic University of Paraná (PUCPR)](https://www.pucpr.br/), 2026–2028
+- 🎓 **Postgraduate degree in DevOps Engineering** — [UNOPAR](https://www.unopar.com.br/), 2026–2027
+- 🎓 **MBA in Software Engineering with Artificial Intelligence** — [UNOPAR](https://www.unopar.com.br/), 2026–2027
+- 🎓 **B.Sc. in Systems Analysis and Development** — [UNOPAR](https://www.unopar.com.br/), 2023–2025
+- 🎓 **Technical High School diploma in Information Technology** — [IFSUL](https://www.ifsul.edu.br/), 2016–2019
 
 
 ## Technologies & Tools
@@ -23,6 +29,7 @@ Cloud-focused professional passionate about building reliable, scalable infrastr
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-%23FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-%23009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-%23E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 
 #### 🔧 IaC & DevOps
 ![Terraform](https://img.shields.io/badge/Terraform-%235835CC?style=for-the-badge&logo=terraform&logoColor=white)
@@ -30,6 +37,7 @@ Cloud-focused professional passionate about building reliable, scalable infrastr
 ![Helm](https://img.shields.io/badge/Helm-%230F1689?style=for-the-badge&logo=helm&logoColor=white)
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-%23EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 ![GitOps](https://img.shields.io/badge/GitOps-%2300BFFF?style=for-the-badge&logo=git&logoColor=white)
+![AWS CloudFormation](https://img.shields.io/badge/CloudFormation-%23FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 #### 🔁 CI/CD
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232088FF?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -44,6 +52,7 @@ Cloud-focused professional passionate about building reliable, scalable infrastr
 ![Python](https://img.shields.io/badge/Python-%233776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-%23121011?style=for-the-badge&logo=gnubash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-%2300ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 #### 🗄️ Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%234169E1?style=for-the-badge&logo=postgresql&logoColor=white)
